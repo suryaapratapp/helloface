@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+dist
+*.log
+tsconfig.tsbuildinfo
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
